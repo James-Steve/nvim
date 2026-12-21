@@ -1,7 +1,7 @@
-ast-grep ast_grep
+ast-grep
 autoflake
 autopep8
-bash-language-server bashls
+bash-language-server
 black
 blackd-client
 blue
@@ -9,24 +9,23 @@ clang-format
 clangd
 codebook
 contextive
-css-lsp cssls
+css-lsp
 darker
 debugpy
 docformatter
-docker-compose-language-service docker_compose_language_service
-dockerfile-language-server dockerls
+docker-compose-language-service
+dockerfile-language-server
 fsautocomplete
 hadolint
-haskell-language-server hls
-html-lsp html
+html-lsp
 hyprls
 isort
 jdtls
-json-lsp jsonls
+json-lsp
 jsonld-lsp
 lemminx
-ltex-ls ltex
-lua-language-server lua_ls
+ltex-ls
+lua-language-server
 luaformatter
 marksman
 netcoredbg
@@ -34,14 +33,13 @@ prettier
 pyink
 pyright
 roslyn
-rust-analyzer rust_analyzer
-rzls
+rust-analyzer
 sql-formatter
 sqlfmt
-termux-language-server termux_language_server
+termux-language-server
 tex-fmt
 texlab
-typescript-language-server ts_ls
-typos-lsp typos_lsp
+typescript-language-server
+typos-lsp
 xmlformatter
-yaml-language-server yamlls
+yaml-language-server
