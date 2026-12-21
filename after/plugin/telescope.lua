@@ -3,6 +3,7 @@ local path_actions = require("telescope_insert_path")
 
 tel.setup({
 	defaults = {
+        path_display = { "truncate", truncate=3}, -- or try "shorten" or "truncate"
 		mappings = {
 			n = {
 				-- E.g. Type `[i`, `[I`, `[a`, `[A`, `[o`, `[O` to insert relative path and select the path in visual mode.
