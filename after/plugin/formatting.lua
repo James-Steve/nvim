@@ -17,7 +17,8 @@ conform.setup({
                 "--tabs", "--keep-newline", "$FILENAME"
             }
             -- args = {"-t -s 4 -u 2 -U 3 -W 50 --no-space-function UpdatePlant.sql"},
-        }
+        },
+        ["shfmt"] = {args = {"$FILENAME"}},
     },
     formatters_by_ft = {
         javascript = {"prettier"},
@@ -41,7 +42,9 @@ conform.setup({
         -- sql = {"sqlfmt"}
         latex = {"tex-fmt"},
         tex = {"tex-fmt"},
-        eruby = {"erb_format"}
+        eruby = {"erb_format"},
+        bash = {"shfmt"},
+        sh = {"shfmt"}
 
     }
     -- format_on_save = {lsp_fallback = false, async = false, timeout_ms = 1000}
