@@ -11,6 +11,14 @@ vim.opt.expandtab = true
 vim.opt.smartindent = true
 
 vim.opt.wrap = false
+-- Wrap lines at word boundaries instead of mid-word
+vim.opt.linebreak = true
+-- Preserve the original line's indentation on wrapped segments
+vim.opt.breakindent = true
+-- Optional: Add extra indentation (e.g., 2 spaces) to wrapped lines
+vim.opt.breakindentopt = "shift:2"
+-- Optional: Display a visual prefix before wrapped lines
+vim.opt.showbreak = ""
 
 vim.opt.swapfile = false
 vim.opt.backup = false
