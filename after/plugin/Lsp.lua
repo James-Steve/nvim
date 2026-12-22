@@ -132,8 +132,11 @@ require("mason").setup({
 	--	"github:nvim-java/mason-registry",
 	},
 })
---require('java').setup({verification = { invalid_mason_registry = false }})
---vim.lsp.config("jdtls",{})
+--[[
+vim.lsp.config("jdtls", {
+  cmd_env = { JAVA_HOME = "/usr/lib/jvm/java-25-openjdk" },
+})
+--]]
 require("mason-lspconfig").setup({ automatic_enable = { exclude = { "codebook" } } })
 require("lsp.Roslyn")
 -- require("lsp.roslywork")
